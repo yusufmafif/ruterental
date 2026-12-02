@@ -47,7 +47,7 @@
 			code,
 			name: custName,
 			summaryText,
-			waHref: `https://wa.me/628119004820?text=${encodeURIComponent(summaryText)}`
+			waHref: `https://wa.me/628981299833?text=${encodeURIComponent(summaryText)}`
 		};
 	}
 

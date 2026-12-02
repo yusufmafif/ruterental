@@ -24,7 +24,7 @@
 				<div class="hero-actions">
 					<a href="#armada" class="btn btn-accent btn-lg">Pilih Mobil</a>
 					<a
-						href="https://wa.me/628119004820"
+						href="https://wa.me/628981299833"
 						class="btn btn-ghost btn-lg"
 						target="_blank"
 						rel="noopener">Chat WhatsApp</a
@@ -47,6 +47,8 @@
 					alt="Hyundai Ioniq 5 armada listrik RUTE Tasikmalaya"
 					width="1300"
 					height="720"
+					fetchpriority="high"
+					decoding="async"
 				/>
 				<div class="hero-ground-shadow" aria-hidden="true"></div>
 				<div class="hero-float-price">

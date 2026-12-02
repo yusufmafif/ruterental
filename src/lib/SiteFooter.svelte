@@ -16,7 +16,7 @@
 
 		<div class="footer-col">
 			<h4>Kontak Langsung</h4>
-			<p><a href="tel:+628119004820">+62 811-9004-820</a> (WhatsApp / Telepon)</p>
+			<p><a href="tel:+628981299833">+62 898-1299-833</a> (WhatsApp / Telepon)</p>
 			<p><a href="mailto:halo@rute-garasi.id">halo@rute-garasi.id</a></p>
 		</div>
 	</div>

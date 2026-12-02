@@ -8,12 +8,78 @@
 			name="description"
 			content="Sewa mobil lepas kunci atau dengan sopir di Tasikmalaya, Garut, dan Bandung. Unit terawat, harga transparan tanpa biaya tersembunyi, serah terima 15 menit."
 		/>
+		<meta name="robots" content="index, follow" />
+		<meta name="author" content="RUTE Garasi Mobil" />
+		<meta name="theme-color" content="#111111" />
+		<link rel="canonical" href="https://ruterental.vercel.app/" />
+
+		<!-- Open Graph -->
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="RUTE" />
+		<meta property="og:locale" content="id_ID" />
+		<meta property="og:title" content="RUTE — Rental Mobil Terkurasi Tasikmalaya, Garut & Bandung" />
+		<meta
+			property="og:description"
+			content="Sewa mobil lepas kunci atau dengan sopir di Tasikmalaya, Garut, dan Bandung. Harga transparan, serah terima 15 menit."
+		/>
+		<meta property="og:url" content="https://ruterental.vercel.app/" />
+		<meta property="og:image" content="https://ruterental.vercel.app/assets/hero-car.png" />
+		<meta property="og:image:alt" content="Hyundai Ioniq 5 armada listrik RUTE" />
+
+		<!-- Twitter -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="RUTE — Rental Mobil Tasikmalaya, Garut & Bandung" />
+		<meta
+			name="twitter:description"
+			content="Sewa mobil lepas kunci atau dengan sopir. Harga transparan, serah terima 15 menit."
+		/>
+		<meta name="twitter:image" content="https://ruterental.vercel.app/assets/hero-car.png" />
+
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" href="/favicon.svg" />
+
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
 			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
 			rel="stylesheet"
 		/>
+
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "AutoRental",
+				"name": "RUTE Garasi Mobil",
+				"url": "https://ruterental.vercel.app/",
+				"image": "https://ruterental.vercel.app/assets/hero-car.png",
+				"telephone": "+62-898-1299-833",
+				"email": "halo@rute-garasi.id",
+				"priceRange": "Rp420.000 - Rp1.350.000",
+				"currenciesAccepted": "IDR",
+				"paymentAccepted": "Transfer Bank, Tunai",
+				"address": {
+					"@type": "PostalAddress",
+					"streetAddress": "Jl. Yudanegara No. 32",
+					"addressLocality": "Tasikmalaya",
+					"addressRegion": "Jawa Barat",
+					"postalCode": "46115",
+					"addressCountry": "ID"
+				},
+				"areaServed": [
+					{ "@type": "City", "name": "Tasikmalaya" },
+					{ "@type": "City", "name": "Garut" },
+					{ "@type": "City", "name": "Bandung" }
+				],
+				"openingHoursSpecification": {
+					"@type": "OpeningHoursSpecification",
+					"dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+					"opens": "06:00",
+					"closes": "22:00"
+				},
+				"knowsLanguage": "id"
+			}
+		</script>
+
 		%sveltekit.head%
 	</head>
 	<body data-sveltekit-preload-data="hover">
